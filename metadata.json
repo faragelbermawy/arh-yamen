@@ -1,0 +1,8 @@
+{
+  "name": " ARH-LTC-MDRO-Hub-final",
+  "description": "A comprehensive educational platform for healthcare professionals to master infection control, PPE protocols, and MDRO prevention using AI-powered assistance and interactive modules at ARH-LTC.\n",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
